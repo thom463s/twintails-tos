@@ -58,6 +58,5 @@ We may update this policy. The effective date above will change when we do. If t
 
 ## 10. Contact
 
-@thom463s
-Email: dev.thom463s@gmail.com
+Discord: @thom463s<br>
 Support server: https://discord.gg/B2hkk7Y8UU
