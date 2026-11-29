@@ -68,5 +68,5 @@ These Terms are governed by the laws of the place where the Bot's operator is ba
 
 ## 15. Contact
 
-Discord: @thom463s
+Discord: @thom463s<br>
 Support server: https://discord.gg/B2hkk7Y8UU
