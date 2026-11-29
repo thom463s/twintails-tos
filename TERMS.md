@@ -32,7 +32,7 @@ We may block users or servers from using the Bot, or change or remove features, 
 
 ## 6. Privacy
 
-Your use of the Bot is also governed by our [Privacy Policy](https://github.com/thom463s/twintails-tos/blob/main/PRIVACY.md).
+Your use of the Bot is also governed by our [Privacy Policy](https://thom463s.github.io/twintails-tos/PRIVACY).
 
 ## 7. Availability and Changes
 
